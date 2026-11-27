@@ -15,12 +15,6 @@ The project layout is divided into three primary functional directories:
 
 ```text
 wisdom/
-├── datasets/                  # Folder 1: Source data splits & benchmarks
-│   ├── wisdombase.xlsx
-│   ├── wisdombridge.xlsx
-│   ├── test1.xlsx
-│   └── test2.xlsx
-│
 ├── inference_scripts/         # Folder 2: LLM inference task runners
 │   ├── explain_proverbs.py
 │   ├── classify_proverbs.py
@@ -32,18 +26,7 @@ wisdom/
     └── evaluate_equivalence.py
 ```
 
-### Section 2: Datasets & Inference Scripts
----
-
-## 📊 1. Datasets (`/datasets`)
-
-This folder houses the reference corpora and experimental validation subsets used throughout the benchmark:
-
-* **`wisdombase.xlsx`**: The foundational master dataset containing the core proverb repository and baseline definitions.
-* **`wisdombridge.xlsx`**: A bridging dataset containing cross-cultural, cross-lingual, or cross-domain proverb alignments.
-* **`test1.xlsx`**: Evaluation benchmark subset 1 (configured for primary explanation and classification pipelines).
-* **`test2.xlsx`**: Evaluation benchmark subset 2 (configured for multi-aspect mapping and equivalent-matching pipelines).
-
+### Section 2: Inference & Evaluation Scripts
 ---
 
 ## 🚀 Getting Started
